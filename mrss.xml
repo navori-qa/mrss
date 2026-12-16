@@ -8,12 +8,12 @@
   <item>
     <title>Item 3</title>
     <description>Item 3</description>
-    <media:content url="" medium="image" duration="10"> </media:content>
+    <media:content url="https://raw.githubusercontent.com/navori-qa/mrss/refs/heads/main/Player%20Connected.png" medium="image" duration="10"> </media:content>
   </item>
   <item>
     <title>Item 3</title>
     <description>Item 3</description>
-    <media:content url="" medium="image" duration="10"> </media:content>
+    <media:content url="https://raw.githubusercontent.com/navori-qa/mrss/refs/heads/main/Player%20Connected.png" medium="image" duration="10"> </media:content>
   </item>
   </channel>
 </rss>
