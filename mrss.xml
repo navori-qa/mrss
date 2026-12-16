@@ -1,0 +1,19 @@
+<rss xmlns:dcterms="http://purl.org/dc/terms/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+  <generator>MRSS </generator>
+  <title>Validity Test</title>
+  <link>http://www.signagelive.com</link>
+  <description>Validity Test</description>
+  <ttl>15</ttl>
+  <item>
+    <title>Item 3</title>
+    <description>Item 3</description>
+    <media:content url="" medium="image" duration="10"> </media:content>
+  </item>
+  <item>
+    <title>Item 3</title>
+    <description>Item 3</description>
+    <media:content url="" medium="image" duration="10"> </media:content>
+  </item>
+  </channel>
+</rss>
